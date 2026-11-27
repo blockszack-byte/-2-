@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cabinet Dentaire Marident | Chirurgie Dentaire — Bir El Djir, Oran</title>
+  <meta name="description" content="Cabinet Dentaire Marident à Bir El Djir, Oran. Chirurgie dentaire, soins, esthétique dentaire, détartrage et urgences. Prenez rendez-vous en ligne ou via WhatsApp." />
+
+  <!-- Google Fonts: Cairo & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              950: '#040d1a',
+              900: '#061326',
+              850: '#071930',
+              800: '#0b2240',
+              700: '#0d2646',
+            },
+            brand: {
+              blue: '#0284c7',
+              darkblue: '#0369a1',
+              cyan: '#38bdf8',
+              soft: '#bae6fd',
+              whatsapp: '#22c55e',
+              whatsappHover: '#16a34a',
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+            cairo: ['"Cairo"', '"Plus Jakarta Sans"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Canvas Confetti CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+
+  <style>
+    html[dir="rtl"], body.rtl {
+      font-family: 'Cairo', 'Plus Jakarta Sans', system-ui, sans-serif;
+    }
+    .ambient-glow-1 {
+      position: absolute;
+      width: 450px;
+      height: 450px;
+      background: radial-gradient(circle, rgba(2, 132, 199, 0.28) 0%, rgba(56, 189, 248, 0.04) 70%, transparent 100%);
+      filter: blur(80px);
+      pointer-events: none;
+      border-radius: 9999px;
+    }
+    .ambient-glow-2 {
+      position: absolute;
+      width: 400px;
+      height: 400px;
+      background: radial-gradient(circle, rgba(56, 189, 248, 0.20) 0%, rgba(2, 132, 199, 0.03) 70%, transparent 100%);
+      filter: blur(90px);
+      pointer-events: none;
+      border-radius: 9999px;
+    }
+  </style>
+</head>
+<body class="bg-gradient-to-b from-[#061326] via-[#0b2240] to-[#071930] text-slate-100 min-h-screen relative overflow-x-hidden selection:bg-brand-blue selection:text-white pb-20 md:pb-0">
+
+  <!-- Ambient Glows -->
+  <div class="ambient-glow-1 top-0 right-0 -mr-20 -mt-20"></div>
+  <div class="ambient-glow-2 top-[35%] left-0 -ml-20"></div>
+  <div class="ambient-glow-1 bottom-[15%] right-0 -mr-20"></div>
+
+  <!-- Top GitHub Notification Banner -->
+  <div class="bg-gradient-to-r from-brand-blue via-brand-darkblue to-brand-blue text-white px-4 py-2.5 text-xs font-semibold relative z-50 border-b border-cyan-400/20 shadow-sm">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-2">
+        <span>🚀</span>
+        <span data-fr="Site web complet autonome (Tailwind CSS CDN + JS) — Prêt pour GitHub !" data-ar="الموقع بالكامل في ملف واحد مستقل (Tailwind CSS CDN + Vanilla JS) — جاهز للرفع على GitHub مباشرة !">
+          Site web complet autonome (Tailwind CSS CDN + JS) — Prêt pour GitHub !
+        </span>
+      </div>
+      <div class="flex items-center gap-2">
+        <button onclick="downloadHtmlFile()" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-white text-brand-darkblue hover:bg-brand-soft font-extrabold text-[11px] transition shadow">
+          <span>📥</span>
+          <span data-fr="Télécharger index.html" data-ar="تحميل ملف index.html">Télécharger index.html</span>
+        </button>
+        <button onclick="copyFullHtmlCode()" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-slate-900/40 hover:bg-slate-900/70 text-white font-bold text-[11px] transition border border-white/20">
+          <span id="copyTopBtnText" data-fr="📋 Copier le code" data-ar="📋 نسخ الكود">📋 Copier le code</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="sticky top-0 z-40 bg-[#061326]/85 backdrop-blur-md border-b border-cyan-300/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20 gap-4">
+        <!-- Brand -->
+        <a href="#" class="flex items-center gap-3.5 group">
+          <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-brand-blue via-brand-darkblue to-brand-cyan flex items-center justify-center text-white text-xl shadow-[0_0_20px_rgba(56,189,248,0.35)] border border-white/20 group-hover:scale-105 transition-transform flex-shrink-0">
+            🦷
+          </div>
+          <div>
+            <div class="font-black text-lg sm:text-xl text-white tracking-tight leading-tight group-hover:text-brand-cyan transition-colors" data-fr="Cabinet Dentaire Marident" data-ar="عيادة ماريدنت لطب الأسنان">
+              Cabinet Dentaire Marident
+            </div>
+            <div class="text-xs text-brand-soft font-semibold" data-fr="Chirurgie Dentaire — Bir El Djir" data-ar="طب وجراحة الأسنان — بئر الجير">
+              Chirurgie Dentaire — Bir El Djir
+            </div>
+          </div>
+        </a>
+
+        <!-- Desktop Nav -->
+        <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold text-slate-200">
+          <a href="#soins" class="hover:text-brand-cyan transition-colors" data-fr="Soins & Services" data-ar="العلاجات والخدمات">Soins & Services</a>
+          <a href="#avant-apres" class="hover:text-brand-cyan transition-colors" data-fr="Résultats" data-ar="قبل / بعد">Résultats</a>
+          <a href="#cabinet" class="hover:text-brand-cyan transition-colors" data-fr="Le Cabinet" data-ar="العيادة والتعقيم">Le Cabinet</a>
+          <a href="#avis" class="hover:text-brand-cyan transition-colors" data-fr="Avis Google" data-ar="آراء المرضى">Avis Google</a>
+          <a href="#urgences" class="hover:text-brand-cyan transition-colors" data-fr="Urgences" data-ar="طوارئ الأسنان">Urgences</a>
+          <a href="#contact" class="hover:text-brand-cyan transition-colors" data-fr="Accès & Contact" data-ar="الموقع والمواعيد">Accès & Contact</a>
+        </nav>
+
+        <!-- Actions -->
+        <div class="flex items-center gap-2.5">
+          <a href="tel:0560051006" class="hidden md:inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-slate-800/80 hover:bg-slate-700/80 border border-cyan-300/25 text-white text-xs font-bold transition">
+            <span class="text-brand-cyan">📞</span>
+            <span dir="ltr">0560 05 10 06</span>
+          </a>
+
+          <button onclick="toggleLanguage()" id="langBtn" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-brand-cyan/10 hover:bg-brand-blue border border-cyan-300/30 text-brand-soft hover:text-white text-xs font-bold transition">
+            🌐 <span>العربية</span>
+          </button>
+
+          <a href="#rdv" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-brand-blue to-brand-darkblue hover:from-brand-darkblue hover:to-brand-blue text-white text-xs sm:text-sm font-bold shadow-lg hover:shadow-cyan-400/20 transition hover:-translate-y-0.5">
+            📅 <span data-fr="Prendre Rendez-vous" data-ar="احجز موعدك">Prendre Rendez-vous</span>
+          </a>
+
+          <!-- Mobile Toggle -->
+          <button onclick="toggleMobileMenu()" class="lg:hidden p-2.5 rounded-xl bg-slate-800 border border-slate-700 text-slate-200">
+            ☰
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer Menu -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-[#061326]/98 border-b border-cyan-300/20 px-4 py-5 space-y-3">
+      <a href="#soins" onclick="toggleMobileMenu()" class="block py-2 text-slate-200 font-semibold" data-fr="Soins & Services" data-ar="العلاجات والخدمات">Soins & Services</a>
+      <a href="#avant-apres" onclick="toggleMobileMenu()" class="block py-2 text-slate-200 font-semibold" data-fr="Résultats Avant/Après" data-ar="مقارنة النتائج قبل / بعد">Résultats Avant/Après</a>
+      <a href="#cabinet" onclick="toggleMobileMenu()" class="block py-2 text-slate-200 font-semibold" data-fr="Le Cabinet & Stérilisation" data-ar="العيادة والتعقيم الطبي">Le Cabinet & Stérilisation</a>
+      <a href="#avis" onclick="toggleMobileMenu()" class="block py-2 text-slate-200 font-semibold" data-fr="Avis Patients (5.0/5)" data-ar="آراء المرضى (5.0/5)">Avis Patients (5.0/5)</a>
+      <a href="#contact" onclick="toggleMobileMenu()" class="block py-2 text-slate-200 font-semibold" data-fr="Contact & Plan" data-ar="الموقع وخريطة الوصول">Contact & Plan</a>
+      <div class="pt-3 border-t border-slate-800 space-y-2">
+        <a href="tel:0560051006" class="flex items-center justify-center gap-2 w-full py-3 rounded-xl bg-slate-800 text-white font-bold text-sm">
+          <span>📞 Appel direct: 0560 05 10 06</span>
+        </a>
+        <button onclick="downloadHtmlFile()" class="w-full py-3 rounded-xl bg-brand-blue text-white font-bold text-sm">
+          📥 <span data-fr="Télécharger index.html" data-ar="تحميل كود index.html">Télécharger index.html</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="pt-10 pb-16 lg:pt-16 lg:pb-24 relative z-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <!-- Hero Left Column -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-brand-cyan/10 border border-cyan-300/30 text-brand-soft text-xs sm:text-sm font-bold backdrop-blur-md">
+            <span class="w-2 h-2 rounded-full bg-brand-cyan animate-ping"></span>
+            <span>💙</span>
+            <span data-fr="Chirurgie Dentaire • Bir El Djir" data-ar="طب وجراحة الأسنان • بئر الجير">Chirurgie Dentaire • Bir El Djir</span>
+          </div>
+
+          <h1 class="text-3xl sm:text-5xl lg:text-5xl font-black text-white tracking-tight leading-[1.18]" data-fr="Cabinet Dentaire <span class='text-brand-cyan'>Marident</span>" data-ar="عيادة <span class='text-brand-cyan'>ماريدنت</span> لطب وجراحة الأسنان">
+            Cabinet Dentaire <span class="text-brand-cyan">Marident</span>
+          </h1>
+
+          <div class="text-base sm:text-lg font-bold text-brand-soft tracking-wide" data-fr="Dentiste — Soins Dentaires, Prévention & Esthétique" data-ar="طبيب أسنان (Dentiste) — علاج، وقاية وتجميل">
+            Dentiste — Soins Dentaires, Prévention & Esthétique
+          </div>
+
+          <p class="text-slate-300 text-sm sm:text-base leading-relaxed max-w-2xl font-normal" data-fr="Un accueil attentif, des explications claires et un suivi soigné dans un cadre propre et rassurant à Bir El Djir." data-ar="استقبال مريح، وشرح واضح لكل خطوة، وعناية دقيقة في بيئة نظيفة ومطمئنة في بئر الجير.">
+            Un accueil attentif, des explications claires et un suivi soigné dans un cadre propre et rassurant à Bir El Djir.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-3.5 pt-2">
+            <a href="#rdv" class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-2xl bg-gradient-to-r from-brand-blue to-brand-darkblue hover:from-brand-darkblue hover:to-brand-blue text-white font-extrabold text-sm sm:text-base shadow-lg shadow-brand-blue/40 transition hover:-translate-y-1">
+              <span>📅</span>
+              <span data-fr="Demander un Rendez-vous" data-ar="طلب موعد فحص">Demander un Rendez-vous</span>
+            </a>
+
+            <a href="https://wa.me/213560051006?text=Bonjour%2C%20je%20souhaite%20prendre%20rendez-vous%20au%20Cabinet%20Marident" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 px-5 py-3.5 rounded-2xl bg-brand-whatsapp hover:bg-brand-whatsappHover text-emerald-950 hover:text-white font-extrabold text-sm sm:text-base shadow-lg shadow-emerald-500/30 transition hover:-translate-y-1">
+              <span>💬</span>
+              <span data-fr="WhatsApp Direct" data-ar="واتساب مباشر">WhatsApp Direct</span>
+            </a>
+
+            <a href="https://www.google.com/maps/search/?api=1&query=Cabinet+Dentaire+Marident+Bir+El+Djir" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-4 py-3.5 rounded-2xl bg-white/5 hover:bg-brand-cyan/15 border border-cyan-300/25 hover:border-brand-cyan text-slate-200 hover:text-white text-sm font-semibold transition hover:-translate-y-0.5">
+              <span>📍</span>
+              <span data-fr="Google Maps" data-ar="خرائط جوجل">Google Maps</span>
+            </a>
+
+            <button onclick="downloadHtmlFile()" class="inline-flex items-center justify-center gap-2 px-4 py-3.5 rounded-2xl bg-brand-blue/20 hover:bg-brand-blue border border-brand-cyan/40 text-brand-soft hover:text-white text-sm font-bold transition hover:-translate-y-0.5">
+              <span>📥</span>
+              <span data-fr="Télécharger index.html" data-ar="تحميل index.html">Télécharger index.html</span>
+            </button>
+          </div>
+
+          <!-- Mini Guarantees -->
+          <div class="pt-4 grid grid-cols-2 sm:grid-cols-3 gap-3 border-t border-slate-800">
+            <div class="flex items-center gap-2 text-xs text-slate-300">
+              <span class="text-brand-cyan">🛡️</span>
+              <span data-fr="Stérilisation certifiée" data-ar="تعقيم صارم 100%">Stérilisation certifiée</span>
+            </div>
+            <div class="flex items-center gap-2 text-xs text-slate-300">
+              <span class="text-brand-cyan">💙</span>
+              <span data-fr="Soins doux & sans douleur" data-ar="عناية فائقة بدون ألم">Soins doux & sans douleur</span>
+            </div>
+            <div class="flex items-center gap-2 text-xs text-slate-300 col-span-2 sm:col-span-1">
+              <span class="text-brand-cyan">🕒</span>
+              <span data-fr="Ponctualité garantie" data-ar="احترام دقيق للمواعيد">Ponctualité garantie</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Card Right Column -->
+        <div class="lg:col-span-5">
+          <div class="relative rounded-3xl p-6 sm:p-7 bg-[#0d2646]/80 backdrop-blur-xl border border-cyan-300/30 shadow-2xl">
+            <div class="flex items-center justify-between pb-5 border-b border-cyan-300/15 mb-5">
+              <div class="flex items-center gap-3.5">
+                <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-brand-blue/40 to-brand-cyan/20 border border-cyan-300/40 flex items-center justify-center text-brand-cyan font-black text-2xl">
+                  M
+                </div>
+                <div>
+                  <h3 class="font-extrabold text-white text-base sm:text-lg leading-tight" data-fr="Cabinet Dentaire Marident" data-ar="عيادة ماريدنت لطب الأسنان">
+                    Cabinet Dentaire Marident
+                  </h3>
+                  <p class="text-xs font-semibold text-brand-cyan mt-0.5" data-fr="Spécialité : Dentiste" data-ar="التخصص : طبيب أسنان">
+                    Spécialité : Dentiste
+                  </p>
+                </div>
+              </div>
+
+              <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 text-xs font-bold">
+                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                <span data-fr="Ouvert" data-ar="مفتوح">Ouvert</span>
+              </div>
+            </div>
+
+            <div class="space-y-3">
+              <div class="flex items-center justify-between gap-3 p-3.5 rounded-2xl bg-[#061326]/65 border border-cyan-300/15 text-xs sm:text-sm">
+                <span class="text-slate-300 font-medium" data-fr="📍 Localisation" data-ar="📍 الموقع">📍 Localisation</span>
+                <a href="https://www.google.com/maps/search/?api=1&query=Cabinet+Dentaire+Marident+Bir+El+Djir" target="_blank" rel="noopener noreferrer" class="font-bold text-white hover:text-brand-cyan transition text-end">
+                  Bir El Djir (MCW6+QQP)
+                </a>
+              </div>
+
+              <div onclick="copyPhoneNumber()" class="flex items-center justify-between gap-3 p-3.5 rounded-2xl bg-[#061326]/65 border border-cyan-300/15 text-xs sm:text-sm cursor-pointer hover:border-brand-cyan transition group" title="Cliquez pour copier">
+                <span class="text-slate-300 font-medium" data-fr="📞 Téléphone" data-ar="📞 الهاتف">📞 Téléphone</span>
+                <div class="flex items-center gap-2">
+                  <strong dir="ltr" class="font-extrabold text-white text-base tracking-wider group-hover:text-brand-cyan transition">0560 05 10 06</strong>
+                  <span id="copyPhoneStatus" class="text-xs text-brand-cyan">📋</span>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between gap-3 p-3.5 rounded-2xl bg-[#061326]/65 border border-cyan-300/15 text-xs sm:text-sm">
+                <span class="text-slate-300 font-medium" data-fr="⭐ Avis Google" data-ar="⭐ تقييم جوجل">⭐ Avis Google</span>
+                <div class="flex items-center gap-1.5">
+                  <span class="text-amber-400 text-xs">★★★★★</span>
+                  <strong class="font-extrabold text-white">5.0 / 5</strong>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between gap-3 p-3.5 rounded-2xl bg-[#061326]/65 border border-cyan-300/15 text-xs sm:text-sm">
+                <span class="text-slate-300 font-medium" data-fr="🕒 Horaires" data-ar="🕒 ساعات العمل">🕒 Horaires</span>
+                <span class="font-semibold text-brand-soft" data-fr="Sam - Jeu : 08:30 - 18:00" data-ar="السبت - الخميس: 08:30 - 18:00">Sam - Jeu : 08:30 - 18:00</span>
+              </div>
+            </div>
+
+            <div class="mt-5 grid grid-cols-2 gap-2.5">
+              <a href="tel:0560051006" class="flex items-center justify-center gap-2 py-2.5 px-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-white text-xs font-bold transition border border-slate-700">
+                <span>📞</span>
+                <span data-fr="Appeler" data-ar="اتصال مباشر">Appeler</span>
+              </a>
+              <a href="https://wa.me/213560051006" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 py-2.5 px-3 rounded-xl bg-emerald-500/20 hover:bg-brand-whatsapp text-emerald-400 hover:text-white text-xs font-bold transition border border-emerald-500/40">
+                <span>💬</span>
+                <span>WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reassurance Highlights -->
+  <section class="py-6 relative z-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+        <div class="p-5 sm:p-6 rounded-2xl bg-[#0d2646]/60 backdrop-blur-md border border-cyan-300/20 hover:border-brand-cyan transition hover:-translate-y-1">
+          <div class="text-2xl mb-3">🛡️</div>
+          <h3 class="text-base font-bold text-white mb-2" data-fr="Stérilisation Certifiée" data-ar="تعقيم طبي معتمد">Stérilisation Certifiée</h3>
+          <p class="text-xs sm:text-sm text-slate-300" data-fr="Autoclave de classe B sous sachets étanches et consommables à usage unique." data-ar="أجهزة أوتوكلاف من الفئة B وأدوات مغلفة لضمان سلامة تامة 100%.">Autoclave de classe B sous sachets étanches et consommables à usage unique.</p>
+        </div>
+
+        <div class="p-5 sm:p-6 rounded-2xl bg-[#0d2646]/60 backdrop-blur-md border border-cyan-300/20 hover:border-brand-cyan transition hover:-translate-y-1">
+          <div class="text-2xl mb-3">🤲</div>
+          <h3 class="text-base font-bold text-white mb-2" data-fr="Soins Doux & Sans Douleur" data-ar="رعاية لطيفة وبدون ألم">Soins Doux & Sans Douleur</h3>
+          <p class="text-xs sm:text-sm text-slate-300" data-fr="Protocoles anesthésiques modernes pour des séances sereines et sans appréhension." data-ar="تخدير موضعي حديث ومريح يزيل الخوف والألم تماماً للأطفال والكبار.">Protocoles anesthésiques modernes pour des séances sereines et sans appréhension.</p>
+        </div>
+
+        <div class="p-5 sm:p-6 rounded-2xl bg-[#0d2646]/60 backdrop-blur-md border border-cyan-300/20 hover:border-brand-cyan transition hover:-translate-y-1">
+          <div class="text-2xl mb-3">✨</div>
+          <h3 class="text-base font-bold text-white mb-2" data-fr="Explications Claires" data-ar="شرح مفصل وشفافية">Explications Claires</h3>
+          <p class="text-xs sm:text-sm text-slate-300" data-fr="Chaque soin est expliqué simplement avec devis transparent avant toute intervention." data-ar="تشخيص دقيق وشرح مبسط لكل خطوة لعلاج مدروس دون مفاجآت.">Chaque soin est expliqué simplement avec devis transparent avant toute intervention.</p>
+        </div>
+
+        <div class="p-5 sm:p-6 rounded-2xl bg-[#0d2646]/60 backdrop-blur-md border border-cyan-300/20 hover:border-brand-cyan transition hover:-translate-y-1">
+          <div class="text-2xl mb-3">📍</div>
+          <h3 class="text-base font-bold text-white mb-2" data-fr="Accès Facile Bir El Djir" data-ar="موقع سهل الوصول">Accès Facile Bir El Djir</h3>
+          <p class="text-xs sm:text-sm text-slate-300" data-fr="Emplacement accessible (MCW6+QQP) avec stationnement à proximité immédiate." data-ar="موقع متميز في بئر الجير ووهران مع توفر أماكن لركن السيارات بجوار العيادة.">Emplacement accessible (MCW6+QQP) avec stationnement à proximité immédiate.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services & Treatments -->
+  <section id="soins" class="py-16 sm:py-24 relative z-10 scroll-mt-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-cyan/10 border border-cyan-300/25 text-brand-cyan text-xs font-bold uppercase tracking-wider mb-3">
+          <span>✨</span>
+          <span data-fr="Prestations Médicales" data-ar="عناية شاملة لابتسامتك">Prestations Médicales</span>
+        </div>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-white tracking-tight mb-4" data-fr="Soins Dentaires & Accompagnement" data-ar="العلاجات والخدمات السنية">
+          Soins Dentaires & Accompagnement
+        </h2>
+        <p class="text-slate-300 text-sm sm:text-base leading-relaxed" data-fr="Une prise en charge attentionnée, du simple contrôle de routine aux réhabilitations esthétiques complexes." data-ar="نهج طبي حديث يعتمد على أحدث التقنيات وأفضل المواد لضمان ابتسامة صحية وجمالية تدوم طويلاً.">
+          Une prise en charge attentionnée, du simple contrôle de routine aux réhabilitations esthétiques complexes.
+        </p>
+
+        <!-- Category Filters -->
+        <div class="flex flex-wrap items-center justify-center gap-2 pt-6" id="filterContainer">
+          <button onclick="filterServicesCategory('all', this)" class="category-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-brand-blue text-white border border-brand-cyan/40 shadow-md" data-fr="Tous les Soins" data-ar="جميع العلاجات">Tous les Soins</button>
+          <button onclick="filterServicesCategory('consultation', this)" class="category-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-[#0d2646]/70 text-slate-300 hover:text-white border border-cyan-300/15" data-fr="Consultation" data-ar="تشخيص وفحص">Consultation</button>
+          <button onclick="filterServicesCategory('soins', this)" class="category-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-[#0d2646]/70 text-slate-300 hover:text-white border border-cyan-300/15" data-fr="Soins & Caries" data-ar="علاج وحشو">Soins & Caries</button>
+          <button onclick="filterServicesCategory('esthetique', this)" class="category-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-[#0d2646]/70 text-slate-300 hover:text-white border border-cyan-300/15" data-fr="Blanchiment" data-ar="تبييض وتجميل">Blanchiment</button>
+          <button onclick="filterServicesCategory('prevention', this)" class="category-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-[#0d2646]/70 text-slate-300 hover:text-white border border-cyan-300/15" data-fr="Détartrage" data-ar="تنظيف ووقاية">Détartrage</button>
+          <button onclick="filterServicesCategory('prothese', this)" class="category-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-[#0d2646]/70 text-slate-300 hover:text-white border border-cyan-300/15" data-fr="Couronnes Zircone" data-ar="تركيبات وزيركون">Couronnes Zircone</button>
+        </div>
+      </div>
+
+      <!-- Services Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7" id="servicesCardsList">
+        
+        <!-- Card 1 -->
+        <div class="service-item-card rounded-2xl p-6 sm:p-7 bg-[#0d2646]/75 backdrop-blur-md border border-cyan-300/20 hover:border-brand-cyan transition hover:-translate-y-1.5 flex flex-col justify-between" data-cat="consultation">
+          <div>
+            <div class="flex items-start justify-between gap-3 mb-4">
+              <span class="text-3xl p-2.5 rounded-2xl bg-brand-blue/20 border border-cyan-300/30">🩺</span>
+              <span class="text-[11px] font-bold px-2.5 py-1 rounded-full bg-brand-cyan/15 text-brand-cyan" data-fr="Indispensable" data-ar="الخطوة الأولى">Indispensable</span>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-2" data-fr="Consultation & Bilan Complet" data-ar="فحص سريري وتشخيص شامل">Consultation & Bilan Complet</h3>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed mb-4" data-fr="Évaluation attentive, caméra intra-orale et explication simple des étapes de soins." data-ar="فحص دقيق وشامل، تشخيص واضح وشرح مبسط لكافة خطوات وخيارات العلاج.">Évaluation attentive, caméra intra-orale et explication simple des étapes de soins.</p>
+          </div>
+          <div class="pt-4 border-t border-cyan-300/15 flex items-center justify-between text-xs">
+            <span class="text-slate-400" data-fr="⏱️ 20-30 min" data-ar="⏱️ 20-30 دقيقة">⏱️ 20-30 min</span>
+            <button onclick="openTreatmentModal('consultation')" class="px-3 py-1.5 rounded-lg bg-brand-blue hover:bg-brand-darkblue text-white font-bold transition" data-fr="Détails & RDV" data-ar="تفاصيل وحجز">Détails & RDV</button>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="service-item-card rounded-2xl p-6 sm:p-7 bg-[#0d2646]/75 backdrop-blur-md border border-cyan-300/20 hover:border-brand-cyan transition hover:-translate-y-1.5 flex flex-col justify-between" data-cat="soins">
+          <div>
+            <div class="flex items-start justify-between gap-3 mb-4">
+              <span class="text-3xl p-2.5 rounded-2xl bg-brand-blue/20 border border-cyan-300/30">✨</span>
+              <span class="text-[11px] font-bold px-2.5 py-1 rounded-full bg-brand-cyan/15 text-brand-cyan" data-fr="Conservateur" data-ar="علاج طبيعي">Conservateur</span>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-2" data-fr="Soins des Caries & Composites" data-ar="علاج التسوس وحشو الأسنان التجميلي">Soins des Caries & Composites</h3>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed mb-4" data-fr="Résines composites nano-hybrides indétectables et traitement endodontique doux." data-ar="حشوات تجميلية بلون السن الطبيعي وعلاج الجذور بطرق لطيفة بدون ألم.">Résines composites nano-hybrides indétectables et traitement endodontique doux.</p>
+          </div>
+          <div class="pt-4 border-t border-cyan-300/15 flex items-center justify-between text-xs">
+            <span class="text-slate-400" data-fr="⏱️ 30-45 min" data-ar="⏱️ 30-45 دقيقة">⏱️ 30-45 min</span>
+            <button onclick="openTreatmentModal('caries')" class="px-3 py-1.5 rounded-lg bg-brand-blue hover:bg-brand-darkblue text-white font-bold transition" data-fr="Détails & RDV" data-ar="تفاصيل وحجز">Détails & RDV</button>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="service-item-card rounded-2xl p-6 sm:p-7 bg-[#0d2646]/75 backdrop-blur-md border border-cyan-300/20 hover:border-brand-cyan transition hover:-translate-y-1.5 flex flex-col justify-between" data-cat="esthetique">
+          <div>
+            <div class="flex items-start justify-between gap-3 mb-4">
+              <span class="text-3xl p-2.5 rounded-2xl bg-brand-blue/20 border border-cyan-300/30">💎</span>
+              <span class="text-[11px] font-bold px-2.5 py-1 rounded-full bg-brand-cyan/15 text-brand-cyan" data-fr="Très demandé" data-ar="الأكثر طلباً">Très demandé</span>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-2" data-fr="Blanchiment Dentaire Professionnel" data-ar="تبييض الأسنان وتجميل الابتسامة">Blanchiment Dentaire Professionnel</h3>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed mb-4" data-fr="Éclaircissement de plusieurs teintes en une séance sécurisée au fauteuil." data-ar="تبييض احترافي آمن داخل العيادة يمنحك ابتسامة مشرقة ويحمي المينا.">Éclaircissement de plusieurs teintes en une séance sécurisée au fauteuil.</p>
+          </div>
+          <div class="pt-4 border-t border-cyan-300/15 flex items-center justify-between text-xs">
+            <span class="text-slate-400" data-fr="⏱️ 45-60 min" data-ar="⏱️ 45-60 دقيقة">⏱️ 45-60 min</span>
+            <button onclick="openTreatmentModal('whitening')" class="px-3 py-1.5 rounded-lg bg-brand-blue hover:bg-brand-darkblue text-white font-bold transition" data-fr="Détails & RDV" data-ar="تفاصيل وحجز">Détails & RDV</button>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="service-item-card rounded-2xl p-6 sm:p-7 bg-[#0d2646]/75 backdrop-blur-md border border-cyan-300/20 hover:border-brand-cyan transition hover:-translate-y-1.5 flex flex-col justify-between" data-cat="prevention">
+          <div>
+            <div class="flex items-start justify-between gap-3 mb-4">
+              <span class="text-3xl p-2.5 rounded-2xl bg-brand-blue/20 border border-cyan-300/30">🛡️</span>
+              <span class="text-[11px] font-bold px-2.5 py-1 rounded-full bg-brand-cyan/15 text-brand-cyan" data-fr="Tous les 6 mois" data-ar="كل 6 أشهر">Tous les 6 mois</span>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-2" data-fr="Détartrage & Polissage Fin" data-ar="تنظيف الجير وتلميع الأسنان">Détartrage & Polissage Fin</h3>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed mb-4" data-fr="Élimination ultrasonique indolore du tartre et des taches de thé, café et tabac." data-ar="إزالة الجير بالموجات فوق الصوتية بدون ألم، تلميع سطحي وإرشادات لصحة اللثة.">Élimination ultrasonique indolore du tartre et des taches de thé, café et tabac.</p>
+          </div>
+          <div class="pt-4 border-t border-cyan-300/15 flex items-center justify-between text-xs">
+            <span class="text-slate-400" data-fr="⏱️ 25-40 min" data-ar="⏱️ 25-40 دقيقة">⏱️ 25-40 min</span>
+            <button onclick="openTreatmentModal('detartrage')" class="px-3 py-1.5 rounded-lg bg-brand-blue hover:bg-brand-darkblue text-white font-bold transition" data-fr="Détails & RDV" data-ar="تفاصيل وحجز">Détails & RDV</button>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="service-item-card rounded-2xl p-6 sm:p-7 bg-[#0d2646]/75 backdrop-blur-md border border-cyan-300/20 hover:border-brand-cyan transition hover:-translate-y-1.5 flex flex-col justify-between" data-cat="prothese">
+          <div>
+            <div class="flex items-start justify-between gap-3 mb-4">
+              <span class="text-3xl p-2.5 rounded-2xl bg-brand-blue/20 border border-cyan-300/30">👑</span>
+              <span class="text-[11px] font-bold px-2.5 py-1 rounded-full bg-brand-cyan/15 text-brand-cyan" data-fr="Zircone pure" data-ar="زيركون أصلي">Zircone pure</span>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-2" data-fr="Couronnes & Prothèses Zircone" data-ar="تركيبات وتلبيسات الزيركون">Couronnes & Prothèses Zircone</h3>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed mb-4" data-fr="Restauration fixe sans bord métallique gris, biocompatible et mimant la dent naturelle." data-ar="تلبيسات زيركون حديثة خالية من المعادن الرمادية تمنحك قوة مضغ ومظهراً فائق الطبيعية.">Restauration fixe sans bord métallique gris, biocompatible et mimant la dent naturelle.</p>
+          </div>
+          <div class="pt-4 border-t border-cyan-300/15 flex items-center justify-between text-xs">
+            <span class="text-slate-400" data-fr="⏱️ 2-3 séances" data-ar="⏱️ 2-3 جلسات">⏱️ 2-3 séances</span>
+            <button onclick="openTreatmentModal('zircone')" class="px-3 py-1.5 rounded-lg bg-brand-blue hover:bg-brand-darkblue text-white font-bold transition" data-fr="Détails & RDV" data-ar="تفاصيل وحجز">Détails & RDV</button>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="service-item-card rounded-2xl p-6 sm:p-7 bg-[#0d2646]/75 backdrop-blur-md border border-cyan-300/20 hover:border-brand-cyan transition hover:-translate-y-1.5 flex flex-col justify-between" data-cat="soins">
+          <div>
+            <div class="flex items-start justify-between gap-3 mb-4">
+              <span class="text-3xl p-2.5 rounded-2xl bg-brand-blue/20 border border-cyan-300/30">🦷</span>
+              <span class="text-[11px] font-bold px-2.5 py-1 rounded-full bg-brand-cyan/15 text-brand-cyan" data-fr="Sans douleur" data-ar="بدون ألم">Sans douleur</span>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-2" data-fr="Chirurgie & Dents de Sagesse" data-ar="جراحة وقلع ضروس العقل">Chirurgie & Dents de Sagesse</h3>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed mb-4" data-fr="Extractions douces sous anesthésie locale efficace avec suivi personnalisé." data-ar="خلع بسيط أو جراحي لضروس العقل بأعلى معايير التعقيم والراحة التامة.">Extractions douces sous anesthésie locale efficace avec suivi personnalisé.</p>
+          </div>
+          <div class="pt-4 border-t border-cyan-300/15 flex items-center justify-between text-xs">
+            <span class="text-slate-400" data-fr="⏱️ 20-40 min" data-ar="⏱️ 20-40 دقيقة">⏱️ 20-40 min</span>
+            <button onclick="openTreatmentModal('chirurgie')" class="px-3 py-1.5 rounded-lg bg-brand-blue hover:bg-brand-darkblue text-white font-bold transition" data-fr="Détails & RDV" data-ar="تفاصيل وحجز">Détails & RDV</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Before / After Interactive Slider -->
+  <section id="avant-apres" class="py-16 sm:py-24 relative z-10 scroll-mt-20">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-cyan/10 border border-cyan-300/25 text-brand-cyan text-xs font-bold uppercase tracking-wider mb-3">
+          <span>✨</span>
+          <span data-fr="Résultats Visibles" data-ar="نتائج واقعية ملموسة">Résultats Visibles</span>
+        </div>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-white tracking-tight mb-3" data-fr="Comparaison Avant / Après" data-ar="مقارنة النتائج قبل وبعد العلاج">
+          Comparaison Avant / Après
+        </h2>
+        <p class="text-slate-300 text-xs sm:text-sm leading-relaxed" data-fr="Glissez le curseur pour comparer l'état initial et le résultat esthétique obtenu." data-ar="حرك المقبض يميناً ويساراً لمشاهدة الفارق الملحوظ في بياض وصحة الأسنان.">
+          Glissez le curseur pour comparer l'état initial et le résultat esthétique obtenu.
+        </p>
+      </div>
+
+      <div class="bg-[#0d2646]/80 rounded-3xl p-4 sm:p-7 border border-cyan-300/25 shadow-2xl backdrop-blur-xl">
+        <div class="mb-4 flex flex-col sm:flex-row items-center justify-between gap-3">
+          <div>
+            <h3 class="text-base sm:text-lg font-bold text-white" data-fr="Blanchiment Dentaire Médical au Fauteuil" data-ar="جلسة تبييض الأسنان بالعيادة">Blanchiment Dentaire Médical au Fauteuil</h3>
+            <p class="text-xs sm:text-sm text-slate-300" data-fr="Éclaircissement de 4 teintes en 45 minutes sans altération de l'émail." data-ar="تفتيح 4 درجات في 45 دقيقة مع حماية تامة لطبقة المينا.">Éclaircissement de 4 teintes en 45 minutes sans altération de l'émail.</p>
+          </div>
+          <span class="text-xs font-bold text-brand-cyan bg-brand-cyan/10 px-3 py-1.5 rounded-lg border border-cyan-300/20" data-fr="↔ Glissez le séparateur" data-ar="↔ اسحب المؤشر للمقارنة">
+            ↔ Glissez le séparateur
+          </span>
+        </div>
+
+        <!-- Slider Track -->
+        <div id="sliderWrapper" class="relative h-72 sm:h-96 md:h-[420px] w-full rounded-2xl overflow-hidden cursor-ew-resize select-none border border-slate-700 bg-slate-950">
+          <!-- After Photo -->
+          <img src="https://images.pexels.com/photos/3762402/pexels-photo-3762402.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200" alt="Après" class="absolute inset-0 w-full h-full object-cover pointer-events-none">
+          <div class="absolute top-4 right-4 z-10 px-3 py-1 rounded-full bg-emerald-600/90 text-white text-xs font-bold shadow-md" data-fr="Résultat Après" data-ar="النتيجة بعد الجلسة">
+            Résultat Après
+          </div>
+
+          <!-- Before Photo Container -->
+          <div id="beforeContainer" class="absolute inset-0 overflow-hidden pointer-events-none" style="width: 50%;">
+            <img id="beforeImg" src="https://images.pexels.com/photos/12474261/pexels-photo-12474261.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200" alt="Avant" class="absolute inset-0 w-full h-full object-cover max-w-none">
+            <div class="absolute top-4 left-4 z-10 px-3 py-1 rounded-full bg-slate-800/90 text-slate-200 text-xs font-bold shadow-md" data-fr="Avant Traitement" data-ar="الحالة قبل العلاج">
+              Avant Traitement
+            </div>
+          </div>
+
+          <!-- Divider -->
+          <div id="sliderBar" class="absolute top-0 bottom-0 z-20 w-1 bg-white shadow-[0_0_12px_rgba(56,189,248,0.8)]" style="left: 50%;">
+            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-gradient-to-br from-brand-blue to-brand-cyan border-2 border-white flex items-center justify-center text-white shadow-lg text-sm">
+              ↔
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Patient Treatment Guide -->
+  <section class="py-12 relative z-10">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="rounded-3xl p-6 sm:p-8 bg-[#0b2240]/80 border border-cyan-300/20 backdrop-blur-md">
+        <div class="text-center max-w-xl mx-auto mb-8">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-cyan/10 text-brand-cyan text-xs font-bold mb-2">
+            <span>💡</span>
+            <span data-fr="Guide Pratique Patient" data-ar="مرشد المريض التفاعلي">Guide Pratique Patient</span>
+          </div>
+          <h3 class="text-xl sm:text-2xl font-bold text-white" data-fr="De quel accompagnement avez-vous besoin ?" data-ar="ما الذي تحتاج إليه اليوم لأسنانك ؟">
+            De quel accompagnement avez-vous besoin ?
+          </h3>
+          <p class="text-xs sm:text-sm text-slate-300 mt-1" data-fr="Sélectionnez votre situation pour obtenir notre conseil personnalisé." data-ar="اختر حالتك للاطلاع على التشخيص المقترح والنصائح المسبقة.">
+            Sélectionnez votre situation pour obtenir notre conseil personnalisé.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-6" id="estimatorTabs">
+          <button onclick="selectNeed('pain', this)" class="need-btn p-3.5 rounded-2xl text-start transition bg-brand-blue text-white shadow-lg border border-brand-cyan/50">
+            <span class="text-2xl mb-2 block">⚡</span>
+            <span class="text-xs sm:text-sm font-bold block leading-tight" data-fr="Douleur ou carie" data-ar="ألم أو حساسية في السن">Douleur ou carie</span>
+          </button>
+          <button onclick="selectNeed('whitening', this)" class="need-btn p-3.5 rounded-2xl text-start transition bg-[#061326]/60 text-slate-300 hover:bg-[#061326] border border-cyan-300/15">
+            <span class="text-2xl mb-2 block">✨</span>
+            <span class="text-xs sm:text-sm font-bold block leading-tight" data-fr="Sublimer mon sourire" data-ar="تبييض وتجميل الابتسامة">Sublimer mon sourire</span>
+          </button>
+          <button onclick="selectNeed('clean', this)" class="need-btn p-3.5 rounded-2xl text-start transition bg-[#061326]/60 text-slate-300 hover:bg-[#061326] border border-cyan-300/15">
+            <span class="text-2xl mb-2 block">🛡️</span>
+            <span class="text-xs sm:text-sm font-bold block leading-tight" data-fr="Contrôle & Détartrage" data-ar="فحص دوري وتنظيف روتيني">Contrôle & Détartrage</span>
+          </button>
+          <button onclick="selectNeed('missing', this)" class="need-btn p-3.5 rounded-2xl text-start transition bg-[#061326]/60 text-slate-300 hover:bg-[#061326] border border-cyan-300/15">
+            <span class="text-2xl mb-2 block">👑</span>
+            <span class="text-xs sm:text-sm font-bold block leading-tight" data-fr="Remplacer une dent" data-ar="تعويض سن مفقود أو مكسور">Remplacer une dent</span>
+          </button>
+        </div>
+
+        <div class="p-5 sm:p-6 rounded-2xl bg-[#061326]/80 border border-cyan-300/25">
+          <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 pb-4 border-b border-slate-800">
+            <div>
+              <span class="text-[11px] font-bold text-brand-cyan uppercase tracking-wider block mb-0.5" data-fr="Soin Recommandé" data-ar="العلاج الموصى به">Soin Recommandé</span>
+              <h4 id="needTitle" class="text-base sm:text-lg font-bold text-white flex items-center gap-2">
+                <span>✓</span> Soins conservateurs & Traitement de carie
+              </h4>
+            </div>
+            <a href="#rdv" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-gradient-to-r from-brand-blue to-brand-darkblue text-white text-xs sm:text-sm font-bold shadow transition">
+              <span>📅</span>
+              <span data-fr="Prendre RDV pour ce besoin" data-ar="حجز موعد لهذا الغرض">Prendre RDV pour ce besoin</span>
+            </a>
+          </div>
+          <div class="pt-4 grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm text-slate-300">
+            <p id="needDesc" class="leading-relaxed">
+              Une douleur vive au froid ou au chaud indique souvent une carie débutante ou une pulpite. Une prise en charge précoce évite la dévitalisation.
+            </p>
+            <div class="p-3 rounded-xl bg-[#0d2646] border border-cyan-300/15 flex items-start gap-2.5">
+              <span class="text-amber-400">💡</span>
+              <span id="needTip" class="text-xs text-slate-200 font-medium leading-relaxed">
+                Conseil : Évitez les boissons trop froides et ne posez pas de comprimé sur la gencive.
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Clinic Tour & Sterilization -->
+  <section id="cabinet" class="py-16 sm:py-24 relative z-10 scroll-mt-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center mb-12">
+        <div class="lg:col-span-7 space-y-4">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-cyan/10 border border-cyan-300/25 text-brand-cyan text-xs font-bold uppercase tracking-wider">
+            <span>✨</span>
+            <span data-fr="Environnement & Hygiène" data-ar="بيئة صحية ومريحة">Environnement & Hygiène</span>
+          </div>
+          <h2 class="text-2xl sm:text-4xl font-extrabold text-white tracking-tight" data-fr="Un Cadre Moderne & Rassurant à Bir El Djir" data-ar="عيادة مجهزة بأحدث المعايير الطبية">
+            Un Cadre Moderne & Rassurant à Bir El Djir
+          </h2>
+          <p class="text-slate-300 text-sm sm:text-base leading-relaxed" data-fr="Conçu pour allier technicité médicale et confort du patient, notre cabinet applique les normes d'hygiène les plus rigoureuses avec des équipements récents." data-ar="نحرص على توفير أعلى درجات النظافة والراحة النفسية لمراجعينا. بيئة هادئة ومعدات متطورة تضمن لك تجربة علاجية مريحة وبدون أي قلق.">
+            Conçu pour allier technicité médicale et confort du patient, notre cabinet applique les normes d'hygiène les plus rigoureuses avec des équipements récents.
+          </p>
+        </div>
+
+        <div class="lg:col-span-5 bg-[#0d2646]/70 border border-cyan-300/25 rounded-2xl p-6 backdrop-blur-md space-y-3 text-xs text-slate-300">
+          <div class="font-bold text-white text-sm flex items-center gap-2 mb-2">
+            <span class="text-emerald-400">🛡️</span>
+            <span data-fr="Protocole d'Asepsie Rigoureux" data-ar="بروتوكول تعقيم صارم 100%">Protocole d'Asepsie Rigoureux</span>
+          </div>
+          <div class="flex items-center gap-2">✓ <span data-fr="Stérilisation autoclave classe B sous sachets étanches" data-ar="أوتوكلاف فئة B لتعقيم الأدوات في أكياس مفرغة">Stérilisation autoclave classe B sous sachets étanches</span></div>
+          <div class="flex items-center gap-2">✓ <span data-fr="Consommables à usage unique systématiques" data-ar="أدوات وحواجز حماية أحادية الاستعمال لكل مريض">Consommables à usage unique systématiques</span></div>
+          <div class="flex items-center gap-2">✓ <span data-fr="Désinfection rigoureuse du fauteuil entre chaque séance" data-ar="تطهير شامل لمقعد الفحص والأسطح بعد كل مريض">Désinfection rigoureuse du fauteuil entre chaque séance</span></div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="rounded-2xl overflow-hidden bg-[#0d2646]/80 border border-cyan-300/20 hover:border-brand-cyan transition shadow-lg">
+          <img src="https://images.pexels.com/photos/305567/pexels-photo-305567.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200" alt="Cabinet" class="w-full h-56 object-cover">
+          <div class="p-5">
+            <h4 class="font-bold text-white text-base mb-1" data-fr="Fauteuil Moderne & Ergonomie" data-ar="كرسي أسنان حديث ومريح">Fauteuil Moderne & Ergonomie</h4>
+            <p class="text-xs text-slate-300" data-fr="Équipements de pointe pour un confort optimal pendant chaque consultation." data-ar="أحدث التجهيزات الطبية لضمان أقصى درجات الراحة للمريض.">Équipements de pointe pour un confort optimal pendant chaque consultation.</p>
+          </div>
+        </div>
+
+        <div class="rounded-2xl overflow-hidden bg-[#0d2646]/80 border border-cyan-300/20 hover:border-brand-cyan transition shadow-lg">
+          <img src="https://images.pexels.com/photos/6809639/pexels-photo-6809639.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200" alt="Diagnostic" class="w-full h-56 object-cover">
+          <div class="p-5">
+            <h4 class="font-bold text-white text-base mb-1" data-fr="Diagnostic Haute Résolution" data-ar="أجهزة تشخيص رقمية دقيقة">Diagnostic Haute Résolution</h4>
+            <p class="text-xs text-slate-300" data-fr="Imagerie et technologies précises pour une vision détaillée de votre santé bucco-dentaire." data-ar="شاشات عرض رقمية لرؤية تفاصيل الأسنان وشرح خطوات العلاج.">Imagerie et technologies précises pour une vision détaillée de votre santé bucco-dentaire.</p>
+          </div>
+        </div>
+
+        <div class="rounded-2xl overflow-hidden bg-[#0d2646]/80 border border-cyan-300/20 hover:border-brand-cyan transition shadow-lg">
+          <img src="https://images.pexels.com/photos/3845757/pexels-photo-3845757.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200" alt="Écoute" class="w-full h-56 object-cover">
+          <div class="p-5">
+            <h4 class="font-bold text-white text-base mb-1" data-fr="Écoute & Dialogue Bienveillant" data-ar="استماع واهتمام براحة المريض">Écoute & Dialogue Bienveillant</h4>
+            <p class="text-xs text-slate-300" data-fr="Nous prenons le temps de répondre à toutes vos interrogations avec bienveillance." data-ar="نمنحك الوقت الكافي للإجابة على كل استفساراتك وتوضيح البدائل.">Nous prenons le temps de répondre à toutes vos interrogations avec bienveillance.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Emergency Banner -->
+  <section id="urgences" class="py-12 relative z-10 scroll-mt-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="rounded-3xl p-6 sm:p-8 bg-gradient-to-r from-red-950/40 via-[#0d2646] to-[#061326] border border-red-500/30 shadow-2xl">
+        <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 pb-6 border-b border-red-500/20">
+          <div>
+            <span class="text-xs font-extrabold uppercase tracking-wider text-red-400 block mb-1" data-fr="🚨 SERVICE URGENCES DENTAIRES BIR EL DJIR" data-ar="🚨 طوارئ الأسنان بئر الجير ووهران">
+              🚨 SERVICE URGENCES DENTAIRES BIR EL DJIR
+            </span>
+            <h3 class="text-xl sm:text-3xl font-extrabold text-white" data-fr="Rage de dent aiguë ou choc dentaire ?" data-ar="ألم حاد لا يحتمل أو حادث طارئ في السن ؟">
